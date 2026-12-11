@@ -153,15 +153,6 @@ Generate truth tables for `p || !p` (tautology), `p && !p` (contradiction), and 
 7. Exactly 2^n unique rows.
 8. Exactly 16 distinct output columns, including constant false and constant true.
 
-## Assessment rubric (100 points)
-| Criterion | Points |
-|---|---:|
-| Correct Boolean expressions | 25 |
-| Exhaustive assignment generation | 20 |
-| Correct truth tables and intermediate columns | 25 |
-| Equivalence and classification checks | 20 |
-| Readability, compilation, and explanation | 10 |
-
 ## Build and run
 Linux/macOS with G++: `g++ -std=c++17 -Wall -Wextra lab1.cpp -o lab1` then `./lab1`.
 Windows with MinGW: `g++ -std=c++17 -Wall -Wextra lab1.cpp -o lab1.exe` then `.\lab1.exe` in PowerShell.
